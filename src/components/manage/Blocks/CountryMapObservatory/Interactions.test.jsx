@@ -74,6 +74,11 @@ describe('CountryMapObservatory Interactions', () => {
     expect(tooltip.style.top).toBe('210px');
     expect(overlaySource.addFeature).toHaveBeenCalledTimes(1);
 
+    act(() => {
+      moveHandler({ dragging: true });
+    });
+    expect(tooltip.style.visibility).toBe('hidden');
+
     mockMap.forEachFeatureAtPixel.mockReturnValue(null);
     act(() => {
       moveHandler({ dragging: false, pixel: [30, 50] });

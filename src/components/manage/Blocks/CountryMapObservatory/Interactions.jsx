@@ -3,16 +3,17 @@ import React from 'react';
 import { euCountryNames } from '@eeacms/volto-cca-policy/helpers';
 import { useMapContext } from '@eeacms/volto-openlayers-map/api';
 
-const euCountryNamesFiltered = euCountryNames.filter(
-  (countryName) => countryName !== 'United Kingdom',
+const supportedCountries = new Set(
+  euCountryNames.filter((countryName) => countryName !== 'United Kingdom'),
 );
 const tooltipOffset = 10;
 
 function getTooltipPixel(map, feature) {
   const geometry = feature.getGeometry();
+  const geometryType = geometry.getType();
   let interiorPoint;
 
-  if (geometry.getType() === 'MultiPolygon') {
+  if (geometryType === 'MultiPolygon') {
     const largestPolygon = geometry
       .getPolygons()
       .reduce(
@@ -21,7 +22,7 @@ function getTooltipPixel(map, feature) {
         null,
       );
     interiorPoint = largestPolygon?.getInteriorPoint();
-  } else if (geometry.getType() === 'Polygon') {
+  } else if (geometryType === 'Polygon') {
     interiorPoint = geometry.getInteriorPoint();
   }
 
@@ -39,12 +40,12 @@ function getTooltipPixel(map, feature) {
 function setTooltipVisibility(node, label, pixel, visible) {
   if (!node) return;
   if (visible) {
-    node.innerHTML = label;
+    node.textContent = label;
     node.style.visibility = 'visible';
     node.style.left = `${Math.floor(pixel[0] + tooltipOffset)}px`;
     node.style.top = `${Math.floor(pixel[1] + tooltipOffset)}px`;
   } else {
-    node.innerHTML = '';
+    node.textContent = '';
     node.style.visibility = 'hidden';
   }
 }
@@ -56,37 +57,34 @@ export const Interactions = ({ overlaySource, tooltipRef, onFeatureClick }) => {
     if (!map) return;
 
     let highlight = null;
+    const mapTarget = map.getTargetElement();
+    const tooltipNode = tooltipRef.current;
 
     const onPointerMove = (evt) => {
       if (evt.dragging) {
+        setTooltipVisibility(tooltipNode, '', null, false);
         return;
       }
       const pixel = evt.pixel || map.getEventPixel(evt.originalEvent);
       const feature = map.forEachFeatureAtPixel(pixel, function (feature) {
         return feature;
       });
-      const isCountry =
-        feature && euCountryNamesFiltered.includes(feature.get('na'));
+      const isCountry = feature && supportedCountries.has(feature.get('na'));
+      const nextHighlight = isCountry ? feature : null;
 
-      if (feature !== highlight) {
+      if (nextHighlight !== highlight) {
         if (highlight) {
-          try {
-            map.getTargetElement().style.cursor = '';
-            overlaySource.removeFeature(highlight);
-          } catch {}
+          overlaySource.removeFeature(highlight);
         }
-        if (isCountry) {
-          overlaySource.addFeature(feature);
-          map.getTargetElement().style.cursor = 'pointer';
-          highlight = feature;
-        } else {
-          map.getTargetElement().style.cursor = '';
-          highlight = null;
+        if (nextHighlight) {
+          overlaySource.addFeature(nextHighlight);
         }
+        highlight = nextHighlight;
+        mapTarget.style.cursor = highlight ? 'pointer' : '';
       }
 
       setTooltipVisibility(
-        tooltipRef.current,
+        tooltipNode,
         isCountry ? feature.get('na') : '',
         isCountry ? getTooltipPixel(map, feature) : pixel,
         isCountry,
@@ -112,6 +110,11 @@ export const Interactions = ({ overlaySource, tooltipRef, onFeatureClick }) => {
     return () => {
       map.un('pointermove', onPointerMove);
       map.un('click', onClick);
+      if (highlight) {
+        overlaySource.removeFeature(highlight);
+      }
+      mapTarget.style.cursor = '';
+      setTooltipVisibility(tooltipNode, '', null, false);
     };
   }, [map, overlaySource, tooltipRef, onFeatureClick]);
 
