@@ -77,7 +77,6 @@ import './slate-styles.less';
 import BrokenLinks from './components/theme/Views/BrokenLinks';
 
 import GeolocationWidget from './components/manage/Widgets/GeolocationWidget';
-// import MigrationButtons from './components/MigrationButtons';
 
 const getEnv = () => (typeof window !== 'undefined' ? window.env : process.env);
 
@@ -561,10 +560,6 @@ const applyConfig = (config) => {
 
   config.settings.appExtras = [
     ...(config.settings.appExtras || []),
-    // {
-    //   match: '',
-    //   component: MigrationButtons,
-    // },
     {
       match: '',
       component: TranslationDisclaimer,
