@@ -1,5 +1,4 @@
 import contentSVG from '@plone/volto/icons/content.svg';
-import { blockAvailableInMission } from '@eeacms/volto-cca-policy/utils';
 import ASTNavigationView from './ASTNavigationView';
 import ASTNavigationEdit from './ASTNavigationEdit';
 
@@ -19,9 +18,6 @@ export default function installBlock(config) {
       view: [],
     },
     variations: [],
-    restricted: ({ properties, block }) => {
-      return blockAvailableInMission(properties, block);
-    },
   };
 
   return config;

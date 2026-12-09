@@ -1,5 +1,4 @@
 import { compose } from 'redux';
-import { blockAvailableInMission } from '@eeacms/volto-cca-policy/utils';
 
 import installECDEIndicatorsBlock from './ECDEIndicators';
 import installCaseStudyExplorerBlock from './CaseStudyExplorer';
@@ -51,15 +50,6 @@ export default function installBlocks(config) {
       'https://shareit.eea.europa.eu',
     ],
   };
-
-  if (config.blocks.blocksConfig.countryFlag) {
-    config.blocks.blocksConfig.countryFlag = {
-      ...config.blocks.blocksConfig.countryFlag,
-      restricted: ({ properties, block }) => {
-        return blockAvailableInMission(properties, block);
-      },
-    };
-  }
 
   config.blocks.blocksConfig.gridBlock = {
     ...config.blocks.blocksConfig.gridBlock,

@@ -1,7 +1,6 @@
 import worldSVG from '@plone/volto/icons/world.svg';
 import CaseStudyExplorerEdit from './CaseStudyExplorerEdit';
 import CaseStudyExplorerView from './CaseStudyExplorerView';
-import { blockAvailableInMission } from '@eeacms/volto-cca-policy/utils';
 
 export default function installCaseStudyExplorerBlock(config) {
   config.blocks.blocksConfig.caseStudyExplorer = {
@@ -15,9 +14,6 @@ export default function installCaseStudyExplorerBlock(config) {
     security: {
       addPermission: [],
       view: [],
-    },
-    restricted: ({ properties, block }) => {
-      return blockAvailableInMission(properties, block);
     },
   };
 
