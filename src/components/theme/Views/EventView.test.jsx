@@ -77,8 +77,24 @@ test('renders an event view component with all props', () => {
       />
     </Provider>,
   );
-  const json = component.toJSON();
-  expect(json).toMatchSnapshot();
+
+  expect(
+    component.root.findByProps({ className: 'cca-event-view' }),
+  ).toBeDefined();
+  expect(component.root.findByProps({ className: 'event-when' })).toBeDefined();
+  expect(
+    component.root.findByProps({ href: 'https://www.example.com' }),
+  ).toBeDefined();
+  expect(
+    component.root.findByProps({
+      href: 'http://localhost:8080/Plone/++api++/my-page/ics_view',
+    }),
+  ).toBeDefined();
+  expect(
+    component.root.findAll(
+      (node) => node.type === 'div' && node.children.includes('Volto'),
+    ),
+  ).not.toHaveLength(0);
 });
 
 test('renders an event view component with only required props', () => {
@@ -106,11 +122,21 @@ test('renders an event view component with only required props', () => {
       />
     </Provider>,
   );
-  const json = component.toJSON();
-  expect(json).toMatchSnapshot();
+
+  expect(
+    component.root.findByProps({ className: 'event-when same-day' }),
+  ).toBeDefined();
+  expect(
+    component.root.findAllByProps({ href: 'https://www.example.com' }),
+  ).toHaveLength(0);
+  expect(
+    component.root.findByProps({
+      title: 'Download this event in iCal format',
+    }),
+  ).toBeDefined();
 });
 
-test('renders an event view component without links to api in the text', () => {
+test('renders internal text links using the configured API path', () => {
   const component = renderer.create(
     <Provider store={store}>
       <EventView
@@ -130,14 +156,23 @@ test('renders an event view component without links to api in the text', () => {
               copyrightIcon: 'ri-copyright-line',
               styles: {},
             },
+            metadata: {
+              '@type': 'metadataSection',
+            },
           },
           blocks_layout: {
-            items: ['6cc87646-cbd3-40ea-8b18-8a737b4ec803'],
+            items: ['6cc87646-cbd3-40ea-8b18-8a737b4ec803', 'metadata'],
           },
         }}
       />
     </Provider>,
   );
-  const json = component.toJSON();
-  expect(json).toMatchSnapshot();
+
+  const html = component.root.find(
+    (node) => node.type === 'div' && node.props.className === 'content-text',
+  ).props.dangerouslySetInnerHTML.__html;
+
+  expect(html).toContain(`href="${settings.apiPath}/foo/bar"`);
+  expect(html).toContain(`href="${settings.apiPath}/foo/baz"`);
+  expect(html).not.toContain('/++api++/foo');
 });

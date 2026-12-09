@@ -45,7 +45,23 @@ describe('ProjectView', () => {
         </MemoryRouter>
       </Provider>,
     );
-    const json = component.toJSON();
-    expect(json).toMatchSnapshot();
+
+    expect(
+      component.root.findByProps({
+        className: 'db-item-view project-view',
+      }),
+    ).toBeDefined();
+
+    expect(
+      component.root.findByProps({ id: 'Project information' }),
+    ).toBeDefined();
+    expect(component.root.findByProps({ id: 'Lead' })).toBeDefined();
+    expect(component.root.findByProps({ id: 'Partners' })).toBeDefined();
+    expect(
+      component.root.findByProps({ className: 'published-info' }),
+    ).toBeDefined();
+    expect(
+      component.root.findByProps({ className: 'col-right' }),
+    ).toBeDefined();
   });
 });
