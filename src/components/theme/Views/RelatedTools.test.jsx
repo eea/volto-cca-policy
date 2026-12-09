@@ -9,9 +9,8 @@ jest.mock('@plone/volto/components/manage/UniversalLink/UniversalLink', () => ({
   default: ({ children, href }) => <a href={href}>{children}</a>,
 }));
 
-jest.mock('@eeacms/volto-cca-policy/components/theme/TagOverflowPopup', () => ({
-  __esModule: true,
-  default: ({ items }) => <div>{items.join(', ')}</div>,
+jest.mock('@eeacms/volto-cca-policy/components', () => ({
+  TagOverflowPopup: ({ items }) => <div>{items.join(', ')}</div>,
 }));
 
 jest.mock(
