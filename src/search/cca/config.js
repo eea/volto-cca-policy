@@ -151,14 +151,14 @@ export default function installMainSearch(config) {
     config.searchui.ccaSearch.host =
       process.env.RAZZLE_ES_PROXY_ADDR || getClientProxyAddress();
   }
-  let fieldsMatchAll = [
+  const fieldsMatchAll = new Set([
     'cca_climate_impacts.keyword',
     'cca_adaptation_sectors.keyword',
     'cca_adaptation_elements.keyword',
     'cca_key_type_measure.keyword',
-  ];
+  ]);
   config.searchui.ccaSearch.facets.forEach((facet) => {
-    if (fieldsMatchAll.includes(facet.field)) {
+    if (fieldsMatchAll.has(facet.field)) {
       facet.filterType = 'all';
     }
   });
