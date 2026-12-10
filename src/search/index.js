@@ -51,8 +51,6 @@ const applyConfig = (config) => {
   searchui.navigatorCatalogueSearch.extraQueryParams = extraQueryParams;
   searchui.navigatorGuideSearch.extraQueryParams = extraQueryParams;
 
-  // console.log(config.settings.searchlib);
-
   return config;
 };
 export default applyConfig;
