@@ -35,7 +35,6 @@ const ExtraContent = (props) => {
     <div>
       <div className="result-bottom">
         <div className="result-info">
-          {/* <span className="result-info-title">Published: </span> */}
           <DateTime format="DATE_MED" value={result.issued} />
         </div>
         <div className="result-info">
@@ -53,14 +52,6 @@ const ExtraContent = (props) => {
           <ExternalLink href={result.href}>
             <strong title={result.source} className="source">
               {title}
-              {/* {firstWords(
-                getTermDisplayValue({
-                  vocab,
-                  field: 'cluster_name',
-                  term: result.source,
-                }),
-                8,
-              )} */}
             </strong>
             <SegmentedBreadcrumb
               href={healthBreadcrumb(result.href, is_observatory)}
@@ -96,20 +87,16 @@ const ClusterHorizontalCardItem = (props) => {
   const item = {
     '@id': result.href,
     title: (
-      <>
-        <ExternalLink href={result.href} title={result.title}>
-          {result.title}
-          {result.isNew && (
-            <Label className="new-item">
-              {' '}
-              <FormattedMessage id="New" defaultMessage="New" />
-            </Label>
-          )}
-          {result.isExpired && (
-            <Label className="archived-item">Archived</Label>
-          )}
-        </ExternalLink>
-      </>
+      <ExternalLink href={result.href} title={result.title}>
+        {result.title}
+        {result.isNew && (
+          <Label className="new-item">
+            {' '}
+            <FormattedMessage id="New" defaultMessage="New" />
+          </Label>
+        )}
+        {result.isExpired && <Label className="archived-item">Archived</Label>}
+      </ExternalLink>
     ),
     meta: <ContentClusters clusters={clusters} item={result} />,
     description: props.children ? props.children : <ResultContext {...props} />,
