@@ -56,8 +56,6 @@ msgstr "Filtri attivi huma dejjem murija fil-modalità editjar"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Approċċi ta' Adattament"
 
@@ -166,6 +164,11 @@ msgstr "Aġenda u dokumenti ta' sostenn"
 #: search/common
 msgid "All time"
 msgstr "Il-ħin kollu"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Agħżel periklu wieħed jew aktar rilevanti għax-xogħol tiegħek. Dan
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Agħżel iż-żona ġeografika li għandha tkopri l-għodda tiegħek. Il-kategoriji kollha ta' kopertura jibqgħu viżibbli, u l-għażla ta' kategorija differenti tissostitwixxi l-għażla ġeografika preċedenti."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Agħżel il-mappa tematika:"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Spejjeż u benefiċċji"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "Pajjiżi"
@@ -589,11 +585,6 @@ msgstr "Stati Membri tal-UE u Pajjiżi Membri taż-ŻEE"
 msgid "EU Outermost regions"
 msgstr "Reġjuni ultraperiferiċi tal-UE"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "finanzjament mill-UE"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "Membri tal-Parnership tal-Lvant u Partijiet Kontraenti tal-Komunità tal
 #: messages
 msgid "Economic and Finance"
 msgstr "Ekonomiku u Finanzi"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Eliġibbli biex tirċievi finanzjament"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Għargħar"
 msgid "Focus areas"
 msgstr "Oqsma ta' fokus"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "Għal aktar għażliet ta 'tfittxija"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Funzjonalità"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Programm ta' Finanzjament"
 
@@ -729,11 +708,6 @@ msgstr "Karatterizzazzjoni ġeografika:"
 msgid "Geographic coverage"
 msgstr "Kopertura ġeografika"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Skala ġeografika"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Globali"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Għodod globali"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Mur fit-tfittxija avvanzata"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Gwida"
 msgid "Guide me"
 msgstr "Gwidani"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "HHWS disponibbli (ikklikkja fuq il-pajjiż għal aktar informazzjoni)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Periklu"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Tip ta' Periklu"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Impatti fuq is-saħħa"
 #: messages
 msgid "Heat"
 msgstr "Sħana"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Pjanijiet ta' azzjoni għas-saħħa tas-sħana (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Sistemi ta’ twissija tas-saħħa tas-sħana (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Oġġett minn terzi persuni"
 msgid "Just resilience"
 msgstr "Reżiljenza ġusta"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Sistemi Ewlenin tal-Komunità"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "Lingwa"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "Lingwa tal-konferenza"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Lingwa(i) tal-għodda"
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "Storja tal-missjoni"
 msgid "Mission tool"
 msgstr "Għodda tal-missjoni"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "L-aktar utli għal"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Narrattivi"
 #: messages
 msgid "National"
 msgstr "Nazzjonali"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "HHAP Nazzjonali"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Aħbarijiet"
 msgid "Next step"
 msgstr "Il-pass li jmiss"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Le HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "L-ebda passi tal-Gwida tan-Navigatur ma huma kkonfigurati."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "L-ebda informazzjoni"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Ippubblikat fi Climate-ADAPT"
 msgid "Publishing year"
 msgstr "Sena tal-pubblikazzjoni"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "Pass(i) RAST ta' rilevanza"
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "Neħħi {title} mit-tqabbil"
 msgid "Replace existing file"
 msgstr "Ibdel il-fajl eżistenti"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Żieda fil-livell tal-baħar"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Fittex fid-database Climate-ADAPT"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Fittex il-Missjoni tal-UE dwar l-Adattament"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Sub-Ċittadini:"
 msgid "Subnational"
 msgstr "Subnazzjonali"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Subnazzjonali jew lokali"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Għodod transnazzjonali"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Tip ta' oġġett"
 
@@ -1885,11 +1791,6 @@ msgstr "Użata fi"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Grupp ta’ utenti"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Rekwiżiti tal-utent"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup
