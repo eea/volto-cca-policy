@@ -8,10 +8,6 @@ const messages = defineMessages({
     id: 'Search the Observatory Resource Catalogue...',
     defaultMessage: 'Search the Observatory Resource Catalogue...',
   },
-  placeholderMissionSearch: {
-    id: 'Search the EU Mission on Adaptation',
-    defaultMessage: 'Search the EU Mission on Adaptation',
-  },
   // rest of site
   sitemap: {
     id: 'Sitemap',

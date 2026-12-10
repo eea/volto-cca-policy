@@ -91,10 +91,6 @@ const messages = defineMessages({
     id: 'Search the Observatory Resource Catalogue...',
     defaultMessage: 'Search the Observatory Resource Catalogue...',
   },
-  placeholderMissionSearch: {
-    id: 'Search the EU Mission on Adaptation',
-    defaultMessage: 'Search the EU Mission on Adaptation',
-  },
 });
 
 const applyConfig = (config) => {
@@ -255,28 +251,6 @@ const applyConfig = (config) => {
       ],
     },
     headerSearchBox: [
-      {
-        isDefault: false,
-        // to replace search path change path to whatever you want and match with the page in volto website
-        matchpath: /\/([a-z]{2})\/mission/,
-        path: ({ currentLang }) => `/${currentLang}/mission/advanced-search`,
-        placeholder: ({ intl }) =>
-          intl.formatMessage(messages.placeholderMissionSearch),
-        description: (
-          <FormattedMessage
-            id="For more search options"
-            defaultMessage="For more search options"
-          />
-        ),
-        buttonTitle: (
-          <FormattedMessage
-            id="Go to advanced search"
-            defaultMessage="Go to advanced search"
-          />
-        ),
-        buttonUrl: ({ currentLang }) =>
-          `/${currentLang}/mission/advanced-search/`,
-      },
       {
         isDefault: false,
         // to replace search path change path to whatever you want and match with the page in volto website
