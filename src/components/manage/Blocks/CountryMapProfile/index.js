@@ -15,6 +15,7 @@ export default function installCountryMapProfile(config) {
       addPermission: [],
       view: [],
     },
+    restricted: false,
   };
 
   return config;

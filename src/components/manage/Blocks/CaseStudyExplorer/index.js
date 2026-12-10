@@ -15,6 +15,7 @@ export default function installCaseStudyExplorerBlock(config) {
       addPermission: [],
       view: [],
     },
+    restricted: false,
   };
 
   return config;

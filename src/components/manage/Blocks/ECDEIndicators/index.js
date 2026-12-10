@@ -15,6 +15,7 @@ export default function installECDEIndicatorsBlock(config) {
       addPermission: [],
       view: [],
     },
+    restricted: false,
   };
 
   return config;

@@ -29,6 +29,7 @@ export default function installBlock(config) {
         fullobjects: true,
       },
     ],
+    restricted: false,
   };
 
   return config;

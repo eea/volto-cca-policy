@@ -18,6 +18,7 @@ export default function installBlock(config) {
       view: [],
     },
     variations: [],
+    restricted: false,
   };
 
   return config;

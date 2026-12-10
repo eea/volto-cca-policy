@@ -15,6 +15,7 @@ export default function installCountryMapObservatoryBlock(config) {
       addPermission: [],
       view: [],
     },
+    restricted: false,
   };
 
   return config;

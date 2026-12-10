@@ -51,6 +51,10 @@ export default function installBlocks(config) {
     ],
   };
 
+  if (config.blocks.blocksConfig.countryFlag) {
+    config.blocks.blocksConfig.countryFlag.restricted = false;
+  }
+
   config.blocks.blocksConfig.gridBlock = {
     ...config.blocks.blocksConfig.gridBlock,
     maxLength: 6,
