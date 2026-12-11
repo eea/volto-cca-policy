@@ -8,12 +8,6 @@
 @import './blocks.less';
 @import './print.less';
 
-@subsiteBackgroundGradient: linear-gradient(
-  248.86deg,
-  @green-1 24.22%,
-  @green-2 97.12%
-);
-
 [id='page-document'] > .ui.list,
 .view-wrapper > .ui.list,
 [id='page-document'] > .ui.bulleted.list,
