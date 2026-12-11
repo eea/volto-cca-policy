@@ -75,10 +75,6 @@ export default function FeatureInteraction({
 
     select.on('select', function (e) {
       const features = e.target.getFeatures().getArray();
-      // const pixel = e.mapBrowserEvent.pixel;
-      // clusterLayer.getFeatures(pixel).then((fs) => {
-      //   console.log('fs', { fs, features });
-      // });
 
       features.forEach((feature) => {
         const subfeatures = feature.values_.features;
@@ -103,7 +99,6 @@ export default function FeatureInteraction({
             (ol.extent.getWidth(extent) < resolution &&
               ol.extent.getHeight(extent) < resolution)
           ) {
-            // console.log('set cluster circles style', features[0]);
             setClicked(features[0], resolution);
             clusterCirclesLayer.setStyle(clusterCircleStyle);
           } else {

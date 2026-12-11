@@ -99,11 +99,10 @@ const BottomInfo = ({ item, isEditMode }) => {
   const { '@type': itemType, event_url, subjects, contact_email } = item || {};
   const isCcaEventType = itemType === CCA_EVENT;
   const isExternal = event_url && !event_url.includes(config.settings.apiPath);
-  const isMissionEvent = item['@id'].includes('/en/mission');
 
   return (
     <>
-      {!isMissionEvent && (!isExternal || isCcaEventType) && (
+      {(!isExternal || isCcaEventType) && (
         <div className="event-organisation">
           <FormattedMessage
             id="Organised by EEA"

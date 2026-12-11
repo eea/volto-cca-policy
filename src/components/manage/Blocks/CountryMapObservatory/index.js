@@ -1,7 +1,6 @@
 import worldSVG from '@plone/volto/icons/world.svg';
 import CountryMapObservatoryEdit from './CountryMapObservatoryEdit';
 import CountryMapObservatoryView from './CountryMapObservatoryOLView';
-import { blockAvailableInMission } from '@eeacms/volto-cca-policy/utils';
 
 export default function installCountryMapObservatoryBlock(config) {
   config.blocks.blocksConfig.countryMapObservatory = {
@@ -16,9 +15,7 @@ export default function installCountryMapObservatoryBlock(config) {
       addPermission: [],
       view: [],
     },
-    restricted: ({ properties, block }) => {
-      return blockAvailableInMission(properties, block);
-    },
+    restricted: false,
   };
 
   return config;

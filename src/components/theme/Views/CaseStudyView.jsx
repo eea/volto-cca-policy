@@ -396,7 +396,7 @@ function CaseStudyView(props) {
                     climate.adapt@eea.europa.eu
                   </a>
                 </span>
-                )
+                {')'}
               </p>
               <ShareInfoButton {...props} />
             </Grid.Column>

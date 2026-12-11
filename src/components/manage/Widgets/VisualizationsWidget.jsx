@@ -3,8 +3,6 @@ import PropTypes from 'prop-types';
 import { Button, Checkbox, Form, Input, TextArea } from 'semantic-ui-react';
 import FormFieldWrapper from '@plone/volto/components/manage/Widgets/FormFieldWrapper';
 
-import './visualizations.less';
-
 const emptyVisualization = {
   title: '',
   description: '',

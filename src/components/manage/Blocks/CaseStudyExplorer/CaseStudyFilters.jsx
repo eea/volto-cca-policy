@@ -201,13 +201,6 @@ export default function CaseStudyFilters(props) {
             defaultMessage="Climate-ADAPT case studies"
           />
         </p>
-        {/* <p>
-          <span className="case-study-dot light-blue" />
-          <FormattedMessage
-            id="Case studies collected at national level in Spain, provided by AdapteCCA.es"
-            defaultMessage="Case studies collected at national level in Spain, provided by AdapteCCA.es"
-          />
-        </p> */}
       </div>
     </div>
   );

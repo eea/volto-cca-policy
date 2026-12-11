@@ -126,7 +126,7 @@ describe('EventCardsListingView', () => {
     expect(screen.queryByText('contact@example.com')).toBeNull();
   });
 
-  it('renders multiple event cards with subjects and EEA logo for non-mission events', () => {
+  it('renders multiple event cards with subjects and the EEA logo', () => {
     const items = [
       {
         UID: 'event-3',

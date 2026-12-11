@@ -1,19 +1,12 @@
 /*******************************
         Global Overrides
 *******************************/
-@import './mission.less';
 @import './observatory.less';
 @import './views.less';
 @import './search.less';
 @import './navigator.less';
 @import './blocks.less';
 @import './print.less';
-
-@subsiteBackgroundGradient: linear-gradient(
-  248.86deg,
-  @green-1 24.22%,
-  @green-2 97.12%
-);
 
 [id='page-document'] > .ui.list,
 .view-wrapper > .ui.list,
@@ -67,54 +60,6 @@ p.has--clear--both:empty {
     }
   }
 }
-
-// Add icon for external links
-// .content-area #view {
-//   a[data-linktype='internal'] {
-//     &:before {
-//       content: '' !important;
-//     }
-//   }
-
-//   a[href^="http://"]:not([href*="climate-adapt.eea.europa.eu"]):not(.ui.button):not(:empty),
-//     a[href^="https://"]:not([href*="climate-adapt.eea.europa.eu"]):not(.ui.button):not(:empty),
-//     a[href^="http://"]:not([href*="cca-p6.devel5cph.eionet.europa.eu"]):not(.ui.button):not(:empty),
-//     a[href^="https://"]:not([href*="cca-p6.devel5cph.eionet.europa.eu"]):not(.ui.button):not(:empty)
-//     // a[rel='noopener']:not(.ui.button):not(:empty)
-//   {
-//     &:before {
-//       position: relative;
-//       top: 0;
-//       margin-right: 3px;
-//       color: inherit;
-//       content: '\ecaf';
-//       font-family: remixicon;
-//       font-size: 1em;
-//     }
-
-//     &:visited {
-//       &:before {
-//         // fix visited link icon color
-//         // doesn't work with color: inherit
-//         color: @linkVisitedColor;
-//       }
-//     }
-
-//     &:active {
-//       &:before {
-//         // fix active link icon color
-//         // doesn't work with color: inherit
-//         color: @linkActiveColor;
-//       }
-//     }
-//   }
-
-//   // a[rel='noopener noreferrer']:not(.ui.button):not(:empty),
-//   // a[target='_blank']:not(.ui.button):not(:empty) {
-//   // }
-// }
-
-// General styles
 
 small {
   font-size: 80%;
@@ -284,8 +229,6 @@ iframe {
   .ui.container {
     .wrapper.language-list {
       display: grid;
-      /* display: flex; */
-      /* flex-direction: column; */
       margin: 0.25rem 0;
       gap: 0.25rem;
       grid-auto-flow: column;
@@ -302,7 +245,6 @@ iframe {
         width: fit-content;
         min-width: -moz-max-content;
         min-width: max-content;
-
         max-width: 100%;
         padding: 0;
         border: 1px solid #e6e7e8;
