@@ -56,8 +56,6 @@ msgstr "Активните филтри винаги се показват в р
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Подходи за адаптация"
 
@@ -166,6 +164,11 @@ msgstr "Дневен ред и подкрепящи документи"
 #: search/common
 msgid "All time"
 msgstr "През цялото време"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Изберете една или повече опасности, свъ
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Изберете географската област, която вашият инструмент трябва да покрива. Всички категории на покритие остават видими и изборът на различна категория замества предишния географски избор."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Изберете тематична карта:"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Разходи и ползи"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "Държави"
@@ -589,11 +585,6 @@ msgstr "Държави-членки на ЕС и страни-членки на 
 msgid "EU Outermost regions"
 msgstr "Най-отдалечени региони на ЕС"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "ЕС финансиране"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "Членове на Източното партньорство и до�
 #: messages
 msgid "Economic and Finance"
 msgstr "Икономика и финанси"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Отговаря на условията за получаване на финансиране"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Наводнение"
 msgid "Focus areas"
 msgstr "Зони на фокус"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "За повече опции за търсене"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Функционалност"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Програма за финансиране"
 
@@ -729,11 +708,6 @@ msgstr "Географска характеристика:"
 msgid "Geographic coverage"
 msgstr "Географско покритие"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Географски мащаб"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Глобален"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Глобални инструменти"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Отидете на разширено търсене"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Насоки"
 msgid "Guide me"
 msgstr "Напътствай ме"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "HHWS наличен (щракнете върху държава за допълнителна информация)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Опасност"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Тип опасност"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Въздействия върху здравето"
 #: messages
 msgid "Heat"
 msgstr "Топлина"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Здравни планове за действие при топлина (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Системи за предупреждение за здравето при топлина (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Артикул от трети страни"
 msgid "Just resilience"
 msgstr "Справедливост и устойчивост"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Ключови системи на общността"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "език"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "Език на конференцията"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Език(ци) на инструмента"
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "История на мисията"
 msgid "Mission tool"
 msgstr "Инструмент на мисията"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "Най-полезен за"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Описателни материали"
 #: messages
 msgid "National"
 msgstr "Национален"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "Национален HHAP"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Новини"
 msgid "Next step"
 msgstr "Следваща стъпка"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Няма HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "Не са конфигурирани стъпки на навигационното ръководство."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "Няма информация"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Публикувано в Climate-ADAPT"
 msgid "Publishing year"
 msgstr "Година на издаване"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "RAST стъпка(и) на релевантност"
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "Премахване на {title} от сравнението"
 msgid "Replace existing file"
 msgstr "Замяна на съществуващ файл"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Повишаване на морското равнище"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Търсете в базата данни Climate-ADAPT"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Потърсете в Мисията на ЕС за адаптация"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Субнационали:"
 msgid "Subnational"
 msgstr "Поднационален"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Поднационални или местни"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Транснационални инструменти"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Вид артикул"
 
@@ -1885,11 +1791,6 @@ msgstr "Използва се в"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Потребителска група"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Потребителски изисквания"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup

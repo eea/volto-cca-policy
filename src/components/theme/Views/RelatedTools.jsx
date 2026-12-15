@@ -1,7 +1,7 @@
 import UniversalLink from '@plone/volto/components/manage/UniversalLink/UniversalLink';
 import { Container, Icon } from 'semantic-ui-react';
 import { defineMessages, useIntl } from 'react-intl';
-import TagOverflowPopup from '@eeacms/volto-cca-policy/components/theme/TagOverflowPopup';
+import { TagOverflowPopup } from '@eeacms/volto-cca-policy/components';
 import ToolThumbnail from '@eeacms/volto-cca-policy/components/theme/ToolThumbnail/ToolThumbnail';
 import { formatToolVocabularyValue } from '@eeacms/volto-cca-policy/messages';
 

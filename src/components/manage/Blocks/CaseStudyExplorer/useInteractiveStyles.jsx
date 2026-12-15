@@ -55,8 +55,6 @@ export function useStyles(ol) {
           }),
         }),
       });
-      // const color = feature.get('COLOR') || '#eeeeee';
-      // selected.getFill().setColor(color);
       const color = feature.values_.features[0].values_['color'] || '#ccc';
       selected.image_.getFill().setColor(color);
       return selected;
@@ -91,26 +89,10 @@ export function useStyles(ol) {
 
   const clusterCircleStyle = React.useCallback(
     (cluster, resolution) => {
-      // if (cluster?.ol_uid) {
-      //   console.log(cluster?.ol_uid, cluster);
-      // }
-      // console.log('clusterCircleStyle', {
-      //   cluster,
-      //   resolution,
-      //   clickFeature,
-      //   clickResolution,
-      // });
       if (cluster !== clickFeature || resolution !== clickResolution) {
-        // console.log('return null', {
-        //   cluster,
-        //   clickFeature,
-        //   resolution,
-        //   clickResolution,
-        // });
         return null;
       }
 
-      // console.log('members', cluster);
       const clusterMembers = cluster.get('features');
       const centerCoordinates = cluster.getGeometry().getCoordinates();
       return generatePointsCircle(

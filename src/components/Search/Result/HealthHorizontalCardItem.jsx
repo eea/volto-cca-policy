@@ -26,7 +26,6 @@ const ExtraContent = (props) => {
     <div>
       <div className="result-bottom">
         <div className="result-info">
-          {/* <span className="result-info-title">Published: </span> */}
           <DateTime format="DATE_MED" value={result.issued} />
         </div>
         <div className="result-info">
@@ -75,15 +74,11 @@ const HealthHorizontalCardItem = (props) => {
   const item = {
     '@id': result.href,
     title: (
-      <>
-        <ExternalLink href={result.href} title={result.title}>
-          {result.title}
-          {result.isNew && <Label className="new-item">New</Label>}
-          {result.isExpired && (
-            <Label className="archived-item">Archived</Label>
-          )}
-        </ExternalLink>
-      </>
+      <ExternalLink href={result.href} title={result.title}>
+        {result.title}
+        {result.isNew && <Label className="new-item">New</Label>}
+        {result.isExpired && <Label className="archived-item">Archived</Label>}
+      </ExternalLink>
     ),
     meta: <ContentClusters clusters={clusters} item={result} />,
     description: props.children ? props.children : <ResultContext {...props} />,

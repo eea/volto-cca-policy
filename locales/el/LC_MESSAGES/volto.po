@@ -56,8 +56,6 @@ msgstr "Τα ενεργά φίλτρα εμφανίζονται πάντα σε 
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Προσεγγίσεις Προσαρμογής"
 
@@ -166,6 +164,11 @@ msgstr "Ημερήσια διάταξη και δικαιολογητικά"
 #: search/common
 msgid "All time"
 msgstr "Όλο το χρόνο"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Επιλέξτε έναν ή περισσότερους κινδύνου
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Επιλέξτε τη γεωγραφική περιοχή που πρέπει να καλύπτει το εργαλείο σας. Όλες οι κατηγορίες κάλυψης παραμένουν ορατές και η επιλογή διαφορετικής κατηγορίας αντικαθιστά την προηγούμενη γεωγραφική επιλογή."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Επιλέξτε θεματικό χάρτη:"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Κόστος και οφέλη"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "χωρών"
@@ -589,11 +585,6 @@ msgstr "κράτη μέλη της ΕΕ και χώρες μέλη του ΕΟΧ
 msgid "EU Outermost regions"
 msgstr "Εξόχως απόκεντρες περιοχές της ΕΕ"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "χρηματοδότηση της ΕΕ"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "Μέλη της Ανατολικής Εταιρικής Σχέσης κ�
 #: messages
 msgid "Economic and Finance"
 msgstr "Οικονομικών και Οικονομικών"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Δυνατότητα λήψης χρηματοδότησης"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Πλημμύρα"
 msgid "Focus areas"
 msgstr "Περιοχές εστίασης"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "Για περισσότερες επιλογές αναζήτησης"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Λειτουργικότητα"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Πρόγραμμα χρηματοδότησης"
 
@@ -729,11 +708,6 @@ msgstr "Γεωγραφικός χαρακτηρισμός:"
 msgid "Geographic coverage"
 msgstr "Γεωγραφική κάλυψη"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Γεωγραφική κλίμακα"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Παγκόσμιο"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Παγκόσμια εργαλεία"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Μεταβείτε στη σύνθετη αναζήτηση"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Καθοδήγηση"
 msgid "Guide me"
 msgstr "Οδηγήστε με"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "Διαθέσιμο HHWS (κάντε κλικ στη χώρα για περισσότερες πληροφορίες)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Κίνδυνος"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Τύπος κινδύνου"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Επιπτώσεις στην υγεία"
 #: messages
 msgid "Heat"
 msgstr "Ζέστη"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Σχέδια δράσης για την υγεία της θερμότητας (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Συστήματα προειδοποίησης υγείας για τη θερμότητα (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Είδος από τρίτους"
 msgid "Just resilience"
 msgstr "Δίκαιη ανθεκτικότητα"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Βασικά κοινοτικά συστήματα"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "Γλώσσα"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "Γλώσσα του συνεδρίου"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Γλώσσα(ες) του εργαλείου"
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "Ιστορία της αποστολής"
 msgid "Mission tool"
 msgstr "Εργαλείο της αποστολής"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "Το πιο χρήσιμο για"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Αφηγηματικά κείμενα"
 #: messages
 msgid "National"
 msgstr "Εθνικός"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "Εθνικό HHAP"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Νέα"
 msgid "Next step"
 msgstr "Επόμενο βήμα"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Όχι HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "Δεν έχουν διαμορφωθεί βήματα του Οδηγού Navigator."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "Καμία πληροφορία"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Δημοσιεύτηκε στο Climate-ADAPT"
 msgid "Publishing year"
 msgstr "Έτος έκδοσης"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "Σχετικά βήματα RAST"
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "Αφαίρεση του {title} από τη σύγκριση"
 msgid "Replace existing file"
 msgstr "Αντικατάσταση υπάρχοντος αρχείου"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Άνοδος της στάθμης της θάλασσας"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Αναζητήστε τη βάση δεδομένων Climate-ADAPT"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Αναζητήστε την αποστολή της ΕΕ για την προσαρμογή"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Υποεθνικές:"
 msgid "Subnational"
 msgstr "Υποεθνικό"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Υποεθνικές ή τοπικές"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Διακρατικά εργαλεία"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Τύπος αντικειμένου"
 
@@ -1885,11 +1791,6 @@ msgstr "Χρησιμοποιείται σε"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Ομάδα χρηστών"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Απαιτήσεις χρήστη"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup

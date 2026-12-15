@@ -46,7 +46,26 @@ describe('CaseStudyView', () => {
         </MemoryRouter>
       </Provider>,
     );
-    const json = component.toJSON();
-    expect(json).toMatchSnapshot();
+
+    expect(
+      component.root.findByProps({
+        className: 'db-item-view case-study-view',
+      }),
+    ).toBeDefined();
+    expect(
+      component.root.findAll(
+        (node) =>
+          node.type === 'div' &&
+          node.children.includes('Title Block Component'),
+      ),
+    ).toHaveLength(1);
+    expect(
+      component.root.findByProps({
+        href: 'mailto:climate.adapt@eea.europa.eu',
+      }),
+    ).toBeDefined();
+    expect(
+      component.root.findByProps({ className: 'adaptation-details' }),
+    ).toBeDefined();
   });
 });

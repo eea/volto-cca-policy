@@ -56,8 +56,6 @@ msgstr "Az aktív szűrők mindig szerkesztési módban jelennek meg"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Alkalmazkodási megközelítések"
 
@@ -166,6 +164,11 @@ msgstr "Napirend és alátámasztó dokumentumok"
 #: search/common
 msgid "All time"
 msgstr "Minden alkalommal"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Válasszon ki egy vagy több veszélyt a munkája szempontjából. Ez le
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Válassza ki azt a földrajzi területet, amelyet az eszköznek le kell fednie. Minden lefedettségi kategória látható marad, és egy másik kategória választása felváltja a korábbi földrajzi kijelölést."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Válasszon tematikus térképet:"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Költségek és előnyök"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "Országok"
@@ -589,11 +585,6 @@ msgstr "EU-tagállamok és EGT-tagországok"
 msgid "EU Outermost regions"
 msgstr "Az EU legkülső régiói"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "EU-s finanszírozás"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "a keleti partnerség tagjai és az Energiaközösség szerződő felei"
 #: messages
 msgid "Economic and Finance"
 msgstr "Gazdaság és pénzügyek"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Támogatásra jogosult"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Árvíz"
 msgid "Focus areas"
 msgstr "Fókuszterületek"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "További keresési lehetőségekért"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Funkcionalitás"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Finanszírozási Program"
 
@@ -729,11 +708,6 @@ msgstr "Földrajzi jellemzés:"
 msgid "Geographic coverage"
 msgstr "Földrajzi lefedettség"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Földrajzi lépték"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Globális"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Globális eszközök"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Ugrás a speciális kereséshez"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Útmutatás"
 msgid "Guide me"
 msgstr "Vezess engem"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "HHWS elérhető (további információért kattintson az országra)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Veszély"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Veszély típusa"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Egészségügyi hatások"
 #: messages
 msgid "Heat"
 msgstr "Hőség"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Hőegészségügyi akciótervek (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Hőre figyelmeztető rendszerek (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Harmadik féltől származó tétel"
 msgid "Just resilience"
 msgstr "Igazságos reziliencia"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Kulcsfontosságú közösségi rendszerek"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "Nyelv"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "A konferencia nyelve"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Az eszköz nyelve(i)."
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "Missziós történet"
 msgid "Mission tool"
 msgstr "Missziós eszköz"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "A leghasznosabb a számára"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Leíró szövegek"
 #: messages
 msgid "National"
 msgstr "Nemzeti"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "Országos HHAP"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Hírek"
 msgid "Next step"
 msgstr "Következő lépés"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Nincs HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "Nincsenek konfigurálva a Navigátor útmutató lépései."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "Nincs információ"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Megjelent a Climate-ADAPT-ban"
 msgid "Publishing year"
 msgstr "Megjelenés éve"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "A releváns RAST lépés(ek)."
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "{title} eltávolítása az összehasonlításból"
 msgid "Replace existing file"
 msgstr "Cserélje le a meglévő fájlt"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Tengerszint-emelkedés"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Keresés a Climate-ADAPT adatbázisban"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Keresés az EU alkalmazkodással foglalkozó missziójában"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Alországiak:"
 msgid "Subnational"
 msgstr "Szubnacionális"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Szubnacionális vagy helyi"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Transznacionális eszközök"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Az elem típusa"
 
@@ -1885,11 +1791,6 @@ msgstr "Felhasználva itt"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Felhasználói csoport"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Felhasználói követelmények"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup

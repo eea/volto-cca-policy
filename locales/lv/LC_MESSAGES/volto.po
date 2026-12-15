@@ -56,8 +56,6 @@ msgstr "Aktīvie filtri vienmēr tiek rādīti rediģēšanas režīmā"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Adaptācijas pieejas"
 
@@ -166,6 +164,11 @@ msgstr "Darba kārtība un pamatojošie dokumenti"
 #: search/common
 msgid "All time"
 msgstr "Visu laiku"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Izvēlieties vienu vai vairākus apdraudējumus, kas attiecas uz jūsu d
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Izvēlieties ģeogrāfisko apgabalu, kas jāaptver jūsu rīkam. Visas pārklājuma kategorijas paliek redzamas, un, izvēloties citu kategoriju, tiek aizstāta iepriekšējā ģeogrāfiskā atlase."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Izvēlieties tematisko karti:"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Izmaksas un ieguvumi"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "valstis"
@@ -589,11 +585,6 @@ msgstr "ES dalībvalstis un EEZ dalībvalstis"
 msgid "EU Outermost regions"
 msgstr "ES tālākie reģioni"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "ES finansējums"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "Austrumu partnerības dalībnieki un Enerģētikas kopienas līgumslēdz
 #: messages
 msgid "Economic and Finance"
 msgstr "Ekonomika un finanses"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Tiesības saņemt finansējumu"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Plūdi"
 msgid "Focus areas"
 msgstr "Fokusa zonas"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "Lai iegūtu vairāk meklēšanas iespēju"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Funkcionalitāte"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Finansēšanas programma"
 
@@ -729,11 +708,6 @@ msgstr "Ģeogrāfiskais raksturojums:"
 msgid "Geographic coverage"
 msgstr "Ģeogrāfiskais pārklājums"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Ģeogrāfiskais mērogs"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Globāls"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Globālie rīki"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Dodieties uz izvērsto meklēšanu"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Norādījumi"
 msgid "Guide me"
 msgstr "Vadi mani"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "HHWS pieejams (lai iegūtu plašāku informāciju, noklikšķiniet uz valsts)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Apdraudējums"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Bīstamības veids"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Ietekme uz veselību"
 #: messages
 msgid "Heat"
 msgstr "Karstums"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Siltuma veselības rīcības plāni (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Karstuma veselības brīdinājuma sistēmas (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Prece no trešajām pusēm"
 msgid "Just resilience"
 msgstr "Taisnīga noturība"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Galvenās kopienas sistēmas"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "Valoda"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "Konferences valoda"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Rīka valoda(-as)."
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "Misijas stāsts"
 msgid "Mission tool"
 msgstr "Misijas rīks"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "Visnoderīgākais priekš"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Apraksti"
 #: messages
 msgid "National"
 msgstr "Valsts"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "Valsts HHAP"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Ziņas"
 msgid "Next step"
 msgstr "Nākamais solis"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Nav HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "Nav konfigurēta neviena Navigator Guide darbība."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "Nav informācijas"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Publicēts Climate-ADAPT"
 msgid "Publishing year"
 msgstr "Izdošanas gads"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "atbilstošs(-i) RAST posms(-i)."
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "Noņemt {title} no salīdzinājuma"
 msgid "Replace existing file"
 msgstr "Aizstāt esošo failu"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Jūras līmeņa celšanās"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Meklējiet Climate-ADAPT datu bāzē"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Meklēt ES adaptācijas misijā"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Subpilsoņi:"
 msgid "Subnational"
 msgstr "Subnacionāls"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Subnacionāls vai vietējais"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Starptautiski instrumenti"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Preces veids"
 
@@ -1885,11 +1791,6 @@ msgstr "Izmantots"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Lietotāju grupa"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Lietotāju prasības"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup

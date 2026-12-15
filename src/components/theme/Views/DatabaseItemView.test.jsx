@@ -91,8 +91,14 @@ jest.mock('@eeacms/volto-embed', () => {
 describe('DatabaseItemView', () => {
   it('should render the component', () => {
     const component = renderDatabaseItemView();
-    const json = component.toJSON();
-    expect(json).toMatchSnapshot();
+    const output = JSON.stringify(component.toJSON());
+
+    expect(output).toContain('db-item-view');
+    expect(output).toContain('https://example.org/');
+    expect(output).toContain('/contributor-1');
+    expect(output).toContain('Contributor 1');
+    expect(output).toContain('/contributor-2');
+    expect(output).toContain('Contributor 2');
   });
 
   it('renders the visualizations field in the left column by default', () => {

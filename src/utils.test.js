@@ -1,6 +1,5 @@
 import { flattenToAppURL } from '@plone/volto/helpers/Url/Url';
 import {
-  blockAvailableInMission,
   extractPlanNameAndURL,
   filterBlocks,
   formatTextToHTML,
@@ -17,28 +16,6 @@ jest.mock('@plone/volto/helpers/Url/Url', () => ({
 }));
 
 describe('general utilities', () => {
-  it('checks whether blocks are available inside and outside Mission', () => {
-    expect(blockAvailableInMission({}, { id: 'text' })).toBe(false);
-    expect(
-      blockAvailableInMission(
-        { '@id': 'https://example.com/en/mission/page' },
-        { id: 'mkh_map' },
-      ),
-    ).toBe(false);
-    expect(
-      blockAvailableInMission(
-        { '@id': 'https://example.com/en/mission/page' },
-        { id: 'text' },
-      ),
-    ).toBe(true);
-    expect(
-      blockAvailableInMission(
-        { '@id': 'https://example.com/en/page' },
-        { id: 'rastBlock' },
-      ),
-    ).toBe(true);
-  });
-
   it('recognises the image asset folders that must stay out of the RAST navigation', () => {
     expect(
       isImageAssetFolder({
