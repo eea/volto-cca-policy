@@ -56,8 +56,6 @@ msgstr "Taispeántar scagairí gníomhacha i mód eagarthóireachta i gcónaí"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Cur Chuige Oiriúnaithe"
 
@@ -166,6 +164,11 @@ msgstr "Clár oibre agus doiciméid tacaíochta"
 #: search/common
 msgid "All time"
 msgstr "An t-am ar fad"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Roghnaigh guais amháin nó níos mó a bhaineann le do chuid oibre. Lag
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Roghnaigh an limistéar geografach ba chóir do d'uirlis a chlúdach. Fanann na catagóirí clúdaigh go léir le feiceáil, agus cuirtear catagóir eile in ionad an roghnúcháin gheografaigh roimhe seo."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Roghnaigh mapa téamach:"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Costais agus sochair"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "Tíortha"
@@ -589,11 +585,6 @@ msgstr "Ballstáit an AE agus Ballstáit an LEE"
 msgid "EU Outermost regions"
 msgstr "Réigiúin is forimeallaí an Aontais Eorpaigh"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "maoiniú AE"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "Baill Chomhpháirtíocht an Oirthir agus Páirtithe Conarthacha an Chomh
 #: messages
 msgid "Economic and Finance"
 msgstr "Eacnamaíoch agus Airgeadais"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Incháilithe chun maoiniú a fháil"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Tuilte"
 msgid "Focus areas"
 msgstr "Réimsí fócais"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "Le haghaidh tuilleadh roghanna cuardaigh"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Feidhmiúlacht"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Clár Maoinithe"
 
@@ -729,11 +708,6 @@ msgstr "Tréithriú geografach:"
 msgid "Geographic coverage"
 msgstr "Clúdach geografach"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Scála geografach"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Domhanda"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Uirlisí domhanda"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Téigh chuig cuardach casta"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Treoir"
 msgid "Guide me"
 msgstr "Treoraigh mé"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "HHWS ar fáil (cliceáil ar tír le haghaidh tuilleadh eolais)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Guais"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Cineál Guaise"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Tionchair sláinte"
 #: messages
 msgid "Heat"
 msgstr "Teas"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Pleananna gníomhaíochta um shláinte teasa (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Córais rabhaidh sláinte teasa (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Mír ó thríú páirtithe"
 msgid "Just resilience"
 msgstr "Athléimneacht chóir"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Príomhchórais Phobail"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "Teanga"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "Teanga na comhdhála"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Teanga(cha) na huirlise"
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "Scéal misin"
 msgid "Mission tool"
 msgstr "Uirlis misin"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "An chuid is mó úsáideach le haghaidh"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Cuntais insinte"
 #: messages
 msgid "National"
 msgstr "Náisiúnta"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "HHAP Náisiúnta"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Nuacht"
 msgid "Next step"
 msgstr "An chéad chéim eile"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Níl HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "Níl aon chéimeanna Treoraithe do Navigator cumraithe."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "Gan eolas"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Arna fhoilsiú in Climate-ADAPT"
 msgid "Publishing year"
 msgstr "Bliain foilsitheoireachta"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "Céim(eanna) RAST ábhartha"
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "Bain {title} den chomparáid"
 msgid "Replace existing file"
 msgstr "Ionadaigh an comhad atá ann cheana"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Ardú ar leibhéal na farraige"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Cuardaigh an bunachar sonraí Climate-ADAPT"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Cuardaigh Misean an AE um Oiriúnú"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Fo-Náisiúnta:"
 msgid "Subnational"
 msgstr "Fo-náisiúnta"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Fo-náisiúnta nó áitiúil"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Uirlisí trasnáisiúnta"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Cineál míre"
 
@@ -1885,11 +1791,6 @@ msgstr "Úsáidtear in"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Grúpa úsáideoirí"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Riachtanais úsáideora"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup

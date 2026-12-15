@@ -56,8 +56,6 @@ msgstr "Aktiva filter visas alltid i redigeringsläge"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Anpassningsmetoder"
 
@@ -166,6 +164,11 @@ msgstr "Agenda och stödjande dokument"
 #: search/common
 msgid "All time"
 msgstr "Hela tiden"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Välj en eller flera faror som är relevanta för ditt arbete. Detta beg
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Välj det geografiska område som ditt verktyg ska täcka. Alla täckningskategorier förblir synliga och att välja en annan kategori ersätter det tidigare geografiska urvalet."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Välj tematisk karta:"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Kostnader och fördelar"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "Länder"
@@ -589,11 +585,6 @@ msgstr "EU-medlemsstater och EES-medlemsländer"
 msgid "EU Outermost regions"
 msgstr "EU:s yttersta randområden"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "EU-finansiering"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "Östliga partnerskapsmedlemmar och avtalsslutande parter i energigemensk
 #: messages
 msgid "Economic and Finance"
 msgstr "Ekonomi och finans"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Berättigad att få finansiering"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Översvämning"
 msgid "Focus areas"
 msgstr "Fokusområden"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "För fler sökalternativ"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Funktionalitet"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Finansieringsprogram"
 
@@ -729,11 +708,6 @@ msgstr "Geografisk karaktärisering:"
 msgid "Geographic coverage"
 msgstr "Geografisk täckning"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Geografisk skala"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Global"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Globala verktyg"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Gå till avancerad sökning"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Vägledning"
 msgid "Guide me"
 msgstr "Guide mig"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "HHWS tillgänglig (klicka på land för mer information)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Fara"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Farotyp"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Hälsoeffekter"
 #: messages
 msgid "Heat"
 msgstr "Värme"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Handlingsplaner för värmehälsa (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Värmehälsovarningssystem (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Objekt från tredje part"
 msgid "Just resilience"
 msgstr "Rättvis motståndskraft"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Viktiga gemenskapssystem"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "Språk"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "Konferensens språk"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Verktygets språk"
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "Missionsberättelse"
 msgid "Mission tool"
 msgstr "Missionsverktyg"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "Mest användbar för"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Beskrivningar"
 #: messages
 msgid "National"
 msgstr "Nationell"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "Nationell HHAP"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Nyheter"
 msgid "Next step"
 msgstr "Nästa steg"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Ingen HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "Inga Navigator Guide-steg är konfigurerade."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "Ingen information"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Publicerad i Climate-ADAPT"
 msgid "Publishing year"
 msgstr "Utgivningsår"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "RAST steg av relevans"
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "Ta bort {title} från jämförelsen"
 msgid "Replace existing file"
 msgstr "Ersätt befintlig fil"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Höjning av havsnivån"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Sök i Climate-ADAPT-databasen"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Sök i EU-uppdraget för anpassning"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Sub Nationals:"
 msgid "Subnational"
 msgstr "Subnationell"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Subnationellt eller lokalt"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Transnationella verktyg"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Typ av föremål"
 
@@ -1885,11 +1791,6 @@ msgstr "Används i"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Användargrupp"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Användarkrav"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup

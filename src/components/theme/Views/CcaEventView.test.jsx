@@ -72,8 +72,27 @@ test('renders an event view component with all props', () => {
       />
     </Provider>,
   );
-  const json = component.toJSON();
-  expect(json).toMatchSnapshot();
+
+  expect(
+    component.root.findByProps({ className: 'cca-event-view' }),
+  ).toBeDefined();
+  expect(
+    component.root.findByProps({ href: 'mailto:test@example.com' }),
+  ).toBeDefined();
+  expect(
+    component.root.findByProps({
+      href: 'http://localhost:8080/Plone/my-page/background.pdf',
+    }).children,
+  ).toBeDefined();
+
+  expect(
+    component.root.findByProps({ id: 'Agenda and supporting documents' }),
+  ).toBeDefined();
+  expect(
+    component.root.findByProps({ id: 'Practical information' }),
+  ).toBeDefined();
+  expect(component.root.findByProps({ id: 'Participation' })).toBeDefined();
+  expect(component.root.findByProps({ id: 'Contact' })).toBeDefined();
 });
 
 test('renders an event view component with only required props', () => {
@@ -96,11 +115,21 @@ test('renders an event view component with only required props', () => {
       />
     </Provider>,
   );
-  const json = component.toJSON();
-  expect(json).toMatchSnapshot();
+
+  expect(
+    component.root.findByProps({ className: 'event-when same-day' }),
+  ).toBeDefined();
+  expect(
+    component.root.findAllByProps({ href: 'mailto:test@example.com' }),
+  ).toHaveLength(0);
+  expect(
+    component.root.findByProps({
+      href: 'http://localhost:8080/Plone/my-page/background.pdf',
+    }),
+  ).toBeDefined();
 });
 
-test('renders an event view component without links to api in the text', () => {
+test('renders internal text links using the configured API path', () => {
   const component = renderer.create(
     <Provider store={store}>
       <CcaEventView
@@ -123,6 +152,12 @@ test('renders an event view component without links to api in the text', () => {
       />
     </Provider>,
   );
-  const json = component.toJSON();
-  expect(json).toMatchSnapshot();
+
+  const html = component.root.findAll((node) =>
+    node.props.dangerouslySetInnerHTML?.__html?.includes('internal link'),
+  )[0].props.dangerouslySetInnerHTML.__html;
+
+  expect(html).toContain(`href="${settings.apiPath}/foo/bar"`);
+  expect(html).toContain(`href="${settings.apiPath}/foo/baz"`);
+  expect(html).not.toContain('/++api++/foo');
 });

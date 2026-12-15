@@ -1,10 +1,5 @@
 import installMainSearch from './cca/config';
 import installHealthSearch from './health_observatory/config-health';
-import installMissionStoriesSearch from './mission_stories/config-stories';
-import installMissionToolsSearch from './mission_tools/config-tools';
-import installMissionProjectsSearch from './mission_projects/config-projects';
-import installMissionFundingSearch from './mission_funding/config-funding';
-import installMissionAllSearch from './mission_all/config-all';
 import installNavigatorCatalogueSearch from './navigator_catalogue/config';
 import installNavigatorGuideSearch from './navigator_guide/config';
 
@@ -32,11 +27,6 @@ const applyConfig = (config) => {
   config.settings.searchlib = [
     installMainSearch,
     installHealthSearch,
-    installMissionStoriesSearch,
-    installMissionProjectsSearch,
-    installMissionToolsSearch,
-    installMissionFundingSearch,
-    installMissionAllSearch,
     installNavigatorCatalogueSearch,
     installNavigatorGuideSearch,
   ].reduce((acc, cur) => cur(acc), config.settings.searchlib);
@@ -44,14 +34,8 @@ const applyConfig = (config) => {
   const searchui = config.settings.searchlib.searchui;
   searchui.ccaSearch.extraQueryParams = extraQueryParams;
   searchui.ccaHealthSearch.extraQueryParams = extraQueryParams;
-  searchui.missionProjects.extraQueryParams = extraQueryParams;
-  searchui.missionStoriesSearch.extraQueryParams = extraQueryParams;
-  searchui.missionToolsSearch.extraQueryParams = extraQueryParams;
-  searchui.missionAll.extraQueryParams = extraQueryParams;
   searchui.navigatorCatalogueSearch.extraQueryParams = extraQueryParams;
   searchui.navigatorGuideSearch.extraQueryParams = extraQueryParams;
-
-  // console.log(config.settings.searchlib);
 
   return config;
 };

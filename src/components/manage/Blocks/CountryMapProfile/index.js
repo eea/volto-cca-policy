@@ -1,7 +1,6 @@
 import worldSVG from '@plone/volto/icons/world.svg';
 import Edit from './Edit';
 import View from './OLView';
-import { blockAvailableInMission } from '@eeacms/volto-cca-policy/utils';
 
 export default function installCountryMapProfile(config) {
   config.blocks.blocksConfig.countryMapProfile = {
@@ -16,9 +15,7 @@ export default function installCountryMapProfile(config) {
       addPermission: [],
       view: [],
     },
-    restricted: ({ properties, block }) => {
-      return blockAvailableInMission(properties, block);
-    },
+    restricted: false,
   };
 
   return config;
