@@ -25,8 +25,7 @@
     "@eeacms/volto-eea-website-theme",
     "@eeacms/volto-tabs-block",
     "@eeacms/volto-embed",
-    "@eeacms/volto-globalsearch",
-    "@plone-collective/volto-authomatic"
+    "@eeacms/volto-globalsearch"
   ],
   "dependencies": {
     "@eeacms/volto-datablocks": "*",
@@ -41,7 +40,6 @@
     "@eeacms/volto-slate-label": "3.0.0",
     "@eeacms/volto-tabs-block": "^9.0.3",
     "@elastic/search-ui": "1.21.2",
-    "@plone-collective/volto-authomatic": "2.0.1",
     "@plone-collective/volto-rss-provider": "1.0.1",
     "@tanstack/react-table": "8.19.3",
     "d3-array": "^2.12.1",
