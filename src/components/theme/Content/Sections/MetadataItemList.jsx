@@ -1,5 +1,5 @@
 import { useIntl } from 'react-intl';
-import TagOverflowPopup from '@eeacms/volto-cca-policy/components/theme/TagOverflowPopup';
+import { TagOverflowPopup } from '@eeacms/volto-cca-policy/components';
 
 const MetadataItemList = (props) => {
   const {

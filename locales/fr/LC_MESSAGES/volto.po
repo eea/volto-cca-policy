@@ -56,8 +56,6 @@ msgstr "Les filtres actifs sont toujours affichés en mode édition"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
 #: search/health_observatory/facets-health
-#: search/mission_all/facets-all
-#: search/mission_projects/facets-projects
 msgid "Adaptation Approaches"
 msgstr "Approches d'adaptation"
 
@@ -166,6 +164,11 @@ msgstr "Ordre du jour et pièces justificatives"
 #: search/common
 msgid "All time"
 msgstr "Tout le temps"
+
+#. Default: "Archived"
+#: components/Search/Result/ClusterHorizontalCardItem
+msgid "Archived"
+msgstr ""
 
 #. Default: "At least two valid tools are required for comparison. Select tools from the Navigator Catalogue."
 #: components/theme/CompareTools/CompareToolsView
@@ -292,11 +295,6 @@ msgstr "Choisissez un ou plusieurs dangers pertinents à votre travail. Cela res
 #: search/navigator_guide/guideSteps
 msgid "Choose the geographic area your tool should cover. All coverage categories remain visible, and choosing a different category replaces the previous geographic selection."
 msgstr "Choisissez la zone géographique que votre outil doit couvrir. Toutes les catégories de couverture restent visibles et le choix d'une catégorie différente remplace la sélection géographique précédente."
-
-#. Default: "Choose thematic map:"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Choose thematic map:"
-msgstr "Choisissez une carte thématique :"
 
 #. Default: "Municipalities & other:"
 #: components/theme/Content/Sections/ExtendedToolGeographicMetadata
@@ -446,8 +444,6 @@ msgstr "Coûts et avantages"
 
 #. Default: "Countries"
 #: search/common
-#: search/mission_all/facets-all
-#: search/mission_funding/facets-funding
 #: search/navigator_guide/guideSteps
 msgid "Countries"
 msgstr "Pays"
@@ -589,11 +585,6 @@ msgstr "États membres de l'UE et pays membres de l'EEE"
 msgid "EU Outermost regions"
 msgstr "Régions ultrapériphériques de l'UE"
 
-#. Default: "EU funding"
-#: search/mission_funding/facets-funding
-msgid "EU funding"
-msgstr "Financement de l'UE"
-
 #. Default: "Eastern Parnership Members and Energy Community Contracting Parties"
 #: components/manage/Blocks/CountryMapProfile/Filter
 msgid "Eastern Parnership Members and Energy Community Contracting Parties"
@@ -603,11 +594,6 @@ msgstr "Membres du Partenariat oriental et parties contractantes de la Communaut
 #: messages
 msgid "Economic and Finance"
 msgstr "Économie et finances"
-
-#. Default: "Eligible to receive funding"
-#: search/mission_funding/facets-funding
-msgid "Eligible to receive funding"
-msgstr "Admissible à recevoir un financement"
 
 #. Default: "European"
 #: messages
@@ -684,11 +670,6 @@ msgstr "Inondation"
 msgid "Focus areas"
 msgstr "Domaines d'intervention"
 
-#. Default: "For more search options"
-#: index
-msgid "For more search options"
-msgstr "Pour plus d'options de recherche"
-
 #. Default: "Fullscreen"
 #: components/theme/Views/C3SIndicatorView
 msgid "Fullscreen"
@@ -701,8 +682,6 @@ msgstr "Fonctionnalités"
 
 #. Default: "Funding Programme"
 #: search/cca/facets
-#: search/mission_projects/facets-projects
-#: search/mission_stories/facets-stories
 msgid "Funding Programme"
 msgstr "Programme de financement"
 
@@ -729,11 +708,6 @@ msgstr "Caractérisation géographique :"
 msgid "Geographic coverage"
 msgstr "Couverture géographique"
 
-#. Default: "Geographical scale"
-#: search/mission_tools/facets-tools
-msgid "Geographical scale"
-msgstr "Échelle géographique"
-
 #. Default: "Getting started"
 #: components/theme/ASTNavigation/ASTAccordion
 msgid "Getting started"
@@ -748,11 +722,6 @@ msgstr "Mondial"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueMapView
 msgid "Global tools"
 msgstr "Outils mondiaux"
-
-#. Default: "Go to advanced search"
-#: index
-msgid "Go to advanced search"
-msgstr "Aller à la recherche avancée"
 
 #. Default: "Governance and Institutional"
 #: messages
@@ -789,20 +758,10 @@ msgstr "Orientation"
 msgid "Guide me"
 msgstr "Guide-moi"
 
-#. Default: "HHWS available (click on country for further information)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "HHWS available (click on country for further information)"
-msgstr "HHWS disponible (cliquez sur le pays pour plus d'informations)"
-
 #. Default: "Hazard"
 #: components/Search/NavigatorCatalogue/NavigatorCatalogueCardItem
 msgid "Hazard"
 msgstr "Danger"
-
-#. Default: "Hazard Type"
-#: search/mission_stories/facets-stories
-msgid "Hazard Type"
-msgstr "Type de danger"
 
 #. Default: "Health Impacts"
 #: messages
@@ -823,16 +782,6 @@ msgstr "Impacts sur la santé"
 #: messages
 msgid "Heat"
 msgstr "Chaleur"
-
-#. Default: "Heat health action plans (HHAP)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health action plans (HHAP)"
-msgstr "Plans d'actions santé chaleur (HHAP)"
-
-#. Default: "Heat health warning systems (HHWS)"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Heat health warning systems (HHWS)"
-msgstr "Systèmes d’alerte sanitaire en matière de chaleur (HHWS)"
 
 #. Default: "Heavy precipitation / extreme rainfall"
 #: messages
@@ -915,11 +864,6 @@ msgstr "Article provenant de tiers"
 msgid "Just resilience"
 msgstr "Résilience juste"
 
-#. Default: "Key Community Systems"
-#: search/mission_stories/facets-stories
-msgid "Key Community Systems"
-msgstr "Systèmes communautaires clés"
-
 #. Default: "Key Type Measure"
 #: components/manage/Blocks/FilterAceContent/FilterAceContentView
 #: search/cca/facets
@@ -971,11 +915,6 @@ msgstr "Langue"
 #: components/theme/Views/CcaEventView
 msgid "Language of the conference"
 msgstr "Langue de la conférence"
-
-#. Default: "Language(s) of the tool"
-#: search/mission_tools/facets-tools
-msgid "Language(s) of the tool"
-msgstr "Langue(s) de l'outil"
 
 #. Default: "Last 2 years"
 #: search/common
@@ -1110,11 +1049,6 @@ msgstr "Histoire de la mission"
 msgid "Mission tool"
 msgstr "Outil de la mission"
 
-#. Default: "Most useful for"
-#: search/mission_tools/facets-tools
-msgid "Most useful for"
-msgstr "Le plus utile pour"
-
 #. Default: "Mountain areas"
 #: messages
 msgid "Mountain areas"
@@ -1135,11 +1069,6 @@ msgstr "Récits"
 #: messages
 msgid "National"
 msgstr "National"
-
-#. Default: "National HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "National HHAP"
-msgstr "HHAP national"
 
 #. Default: "Nature based Solutions and Ecosystem based approaches"
 #: messages
@@ -1191,20 +1120,10 @@ msgstr "Actualités"
 msgid "Next step"
 msgstr "Étape suivante"
 
-#. Default: "No HHAP"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No HHAP"
-msgstr "Pas de HHAP"
-
 #. Default: "No Navigator Guide steps are configured."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
 msgid "No Navigator Guide steps are configured."
 msgstr "Aucune étape du Guide du navigateur n'est configurée."
-
-#. Default: "No information"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "No information"
-msgstr "Aucune information"
 
 #. Default: "No options are available for this step."
 #: components/Search/NavigatorGuide/NavigatorGuideContentView
@@ -1398,12 +1317,6 @@ msgstr "Publié dans Climat-ADAPT"
 msgid "Publishing year"
 msgstr "Année de publication"
 
-#. Default: "RAST step(s) of relevance"
-#: search/mission_funding/facets-funding
-#: search/mission_tools/facets-tools
-msgid "RAST step(s) of relevance"
-msgstr "Étape(s) RAST pertinente(s)"
-
 #. Default: "Read the full text of the adaptation option"
 #: components/theme/Views/AdaptationOptionView
 msgid "Read the full text of the adaptation option"
@@ -1495,6 +1408,11 @@ msgstr "Retirer {title} de la comparaison"
 msgid "Replace existing file"
 msgstr "Remplacer le fichier existant"
 
+#. Default: "Reporting year"
+#: components/theme/Views/MissionSignatoryProfile/MissionSignatoryProfileView
+msgid "Reporting year"
+msgstr ""
+
 #. Default: "Reports and decision support"
 #: messages
 msgid "Reports and decision support"
@@ -1515,12 +1433,6 @@ msgstr "Élévation du niveau de la mer"
 #: messages
 msgid "Search the Climate-ADAPT database"
 msgstr "Rechercher dans la base de données Climate-ADAPT"
-
-#. Default: "Search the EU Mission on Adaptation"
-#: index
-#: messages
-msgid "Search the EU Mission on Adaptation"
-msgstr "Rechercher la mission de l'UE sur l'adaptation"
 
 #. Default: "Search the Observatory Resource Catalogue..."
 #: index
@@ -1710,11 +1622,6 @@ msgstr "Sous-nationaux :"
 msgid "Subnational"
 msgstr "Infranational"
 
-#. Default: "Subnational or local"
-#: components/manage/Blocks/CountryMapHeatIndex/Filter
-msgid "Subnational or local"
-msgstr "Infranational ou local"
-
 #. Default: "Success and limiting factors"
 #: components/theme/Views/AdaptationOptionView
 #: components/theme/Views/CaseStudyView
@@ -1836,7 +1743,6 @@ msgstr "Outils transnationaux"
 
 #. Default: "Type of item"
 #: search/common
-#: search/mission_all/facets-all
 msgid "Type of item"
 msgstr "Type d'article"
 
@@ -1885,11 +1791,6 @@ msgstr "Utilisé dans"
 #: components/theme/Views/ExtendedToolView
 msgid "User Group"
 msgstr "Groupe d’utilisateurs"
-
-#. Default: "User requirements"
-#: search/mission_tools/facets-tools
-msgid "User requirements"
-msgstr "Exigences des utilisateurs"
 
 #. Default: "Versions"
 #: components/theme/Content/Sections/Versioning/VersionsGroup

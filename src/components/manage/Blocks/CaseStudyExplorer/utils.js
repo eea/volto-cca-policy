@@ -69,38 +69,39 @@ export function filterCases(cases, activeFilters) {
   return data;
 }
 
+function addFilterOptions(target, rawKeys, rawNames) {
+  const keys = rawKeys?.split(',').slice(1) || [];
+  const names = rawNames?.split(',') || [];
+
+  names.forEach((name, index) => {
+    const key = keys[index];
+
+    if (key && !Object.prototype.hasOwnProperty.call(target, key)) {
+      target[key] = name;
+    }
+  });
+}
+
 export function getFilters(cases) {
-  let _filters = { sectors: {}, impacts: {}, elements: {}, measures: {} };
+  const filters = { sectors: {}, impacts: {}, elements: {}, measures: {} };
 
-  for (let key of Object.keys(cases)) {
-    const _case = cases[key];
+  Object.values(cases).forEach(({ properties }) => {
+    addFilterOptions(
+      filters.sectors,
+      properties.sectors,
+      properties.sectors_str,
+    );
+    addFilterOptions(
+      filters.impacts,
+      properties.impacts,
+      properties.impacts_str,
+    );
+    addFilterOptions(
+      filters.elements,
+      properties.elements,
+      properties.elements_str,
+    );
+  });
 
-    let sectorKeys = _case.properties.sectors.split(',');
-    let sectorNames = _case.properties.sectors_str.split(',');
-    for (let i = 0; i < sectorNames.length; i++) {
-      if (!_filters.sectors.hasOwnProperty(sectorKeys[i + 1])) {
-        _filters.sectors[sectorKeys[i + 1]] = sectorNames[i];
-      }
-    }
-
-    let impactKeys = _case.properties.impacts.split(',');
-    let impactNames = _case.properties.impacts_str.split(',');
-    for (let i = 0; i < impactNames.length; i++) {
-      if (!_filters.impacts.hasOwnProperty(impactKeys[i + 1])) {
-        _filters.impacts[impactKeys[i + 1]] = impactNames[i];
-      }
-    }
-
-    let elementKeys = _case.properties?.elements?.split(',');
-    let elementNames = _case.properties?.elements_str?.split(',') || [];
-    for (let i = 0; i < elementNames.length; i++) {
-      if (
-        !_filters.elements.hasOwnProperty(elementKeys[i + 1]) &&
-        elementKeys[i + 1].length
-      ) {
-        _filters.elements[elementKeys[i + 1]] = elementNames[i];
-      }
-    }
-  }
-  return _filters;
+  return filters;
 }

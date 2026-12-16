@@ -1,7 +1,6 @@
 import zoomSVG from '@plone/volto/icons/zoom.svg';
 import C3SIndicatorsGlossaryBlockEdit from './C3SIndicatorsGlossaryBlockEdit';
 import C3SIndicatorsGlossaryBlockView from './C3SIndicatorsGlossaryBlockView';
-import { blockAvailableInMission } from '@eeacms/volto-cca-policy/utils';
 
 export default function installBlock(config) {
   const blocksConfig = config.blocks.blocksConfig;
@@ -19,9 +18,7 @@ export default function installBlock(config) {
       view: [],
     },
     variations: [],
-    restricted: ({ properties, block }) => {
-      return blockAvailableInMission(properties, block);
-    },
+    restricted: false,
   };
 
   return config;

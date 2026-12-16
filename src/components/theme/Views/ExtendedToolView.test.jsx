@@ -52,6 +52,9 @@ jest.mock('@eeacms/volto-cca-policy/components', () => ({
     );
   },
   PortalMessage: () => <div data-testid="portal-message" />,
+  TagOverflowPopup: jest.requireActual(
+    '@eeacms/volto-cca-policy/components/theme/TagOverflowPopup/TagOverflowPopup',
+  ).default,
   TextField: ({ label, value }) => (
     <>
       <h5>{label}</h5>

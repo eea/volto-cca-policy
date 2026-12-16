@@ -243,6 +243,159 @@ hr {
   }
 }
 
+/* Mission signatory profile */
+.signatory-profile {
+  .ui.items.items-group {
+    margin: 2em 0;
+  }
+
+  ul > li > ul {
+    margin-top: 0.3em;
+    margin-bottom: 1em;
+  }
+
+  .sectors-introduction {
+    margin-top: 3em;
+  }
+
+  .funding-sources,
+  .provide-section {
+    margin-top: 1em;
+  }
+
+  .action-tab {
+    .ui.items.items-group {
+      margin: 1em 0;
+
+      .item {
+        .content {
+          font-size: 16px;
+          max-width: 300px;
+        }
+      }
+
+      .ui.image {
+        width: 35px;
+        height: 35px;
+      }
+    }
+  }
+
+  .ui.inverted.button.back-to-map {
+    margin-bottom: 2em;
+  }
+
+  .funding-sources {
+    span {
+      float: left;
+      margin-right: 5px;
+    }
+  }
+
+  .section-wrapper-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+
+    .date {
+      position: relative;
+      top: 5px;
+    }
+  }
+
+  .description > p {
+    margin-bottom: 1em;
+  }
+
+  .ui.accordion {
+    .content.active {
+      padding: 1rem 1rem !important;
+    }
+  }
+
+  .tab-section-wrapper {
+    padding: 1.5em;
+    margin: 2em 0;
+    background-color: #f9f9f9;
+
+    &.assessment {
+      .ui.accordion {
+        margin-top: 1em;
+
+        .content.active {
+          padding: 1rem 1rem !important;
+          background-color: @white;
+        }
+
+        .ui.segment.border {
+          border: 1px solid #e6e7e8;
+        }
+      }
+    }
+  }
+
+  .section-wrapper {
+    padding: 1em;
+    margin: 1em 0;
+    background-color: #f9f9f9;
+
+    .section-title {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5em;
+    }
+
+    .ui.accordion {
+      margin-top: 1em;
+
+      .content.active {
+        padding-bottom: 1rem !important;
+      }
+    }
+
+    .small-label {
+      font-size: 1em;
+    }
+  }
+
+  strong.date {
+    margin-right: 0.5em;
+  }
+
+  .items-group {
+    display: block !important;
+
+    @media only screen and (min-width: 900px) {
+      &.column {
+        column-count: 2;
+        column-gap: 15px;
+      }
+    }
+
+    .item {
+      padding: 0.5em 0 !important;
+      break-inside: avoid-column;
+      align-items: center;
+
+      .ui.image {
+        width: 40px;
+        height: 40px;
+      }
+
+      .content {
+        font-size: 18px;
+        padding-left: 0.6rem !important;
+        max-width: 300px;
+      }
+    }
+  }
+
+  .footer-text {
+    margin-top: 3em;
+    font-size: 15px;
+  }
+}
+
 .toast-container {
   .ui.segment.basic {
     padding: 0;
@@ -725,5 +878,71 @@ hr {
 .extended-tool {
   .ui.segment.breadcrumbs {
     background-color: #f7f8fa;
+  }
+}
+
+// Visualizations widget
+.visualizations-widget {
+  max-width: 760px;
+
+  .visualizations-widget-item {
+    padding: 1.25rem;
+    border: 1px solid #d8d8d8;
+    margin-bottom: 1rem;
+    background: #fff;
+  }
+
+  .visualizations-widget-item-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #e6e6e6;
+    margin-bottom: 1rem;
+    gap: 1rem;
+
+    h4 {
+      margin: 0;
+      color: #1f405c;
+      font-size: 1rem;
+    }
+
+    .ui.buttons {
+      flex-shrink: 0;
+    }
+  }
+
+  .field {
+    margin-bottom: 1rem;
+
+    > label {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: #1f405c;
+      font-weight: 700;
+    }
+  }
+
+  .ui.input,
+  textarea {
+    width: 100%;
+  }
+
+  textarea {
+    min-height: 8rem;
+    resize: vertical;
+  }
+
+  .fields {
+    align-items: flex-end;
+    margin-bottom: 0;
+  }
+
+  .visualizations-widget-height {
+    max-width: 180px;
+  }
+
+  .visualizations-widget-layout {
+    padding-bottom: 0.55rem;
   }
 }
