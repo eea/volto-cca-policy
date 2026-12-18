@@ -72,8 +72,8 @@ const createIframe = (
   // return '<iframe src="http://ecde-dev.copernicus-climate.eu/apps/ecde/?disabled=true&theme=eea&indicator=18_consecutive_dry_days" style="width: 100%; border: 0; height: min(800px, 80vh);"/>';
   if (typeof ecde_identifier !== 'undefined' && ecde_identifier) {
     return (
-      // '<iframe src="http://ecde-dev.copernicus-climate.eu/apps/ecde/?disabled=true&theme=eea&indicator=' +
-      '<iframe src="https://apps.copernicus-climate.eu/c3s-apps/ecde/?disabled=true&theme=eea&indicator=' +
+      '<iframe src="https://european-climate-data-explorer.climate.copernicus.eu/?disabled=true&theme=eea&indicator=' +
+      // '<iframe src="https://apps.copernicus-climate.eu/c3s-apps/ecde/?disabled=true&theme=eea&indicator=' +
       ecde_identifier +
       '" style="width: 100%; border: 0; height: min(800px, 80vh);"/>'
     );
