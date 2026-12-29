@@ -21,7 +21,7 @@ export const WIDGET_MACRO_TRANS_REGIONS = Object.entries(BIOREGIONS)
     text: value,
   }))
   .filter((macro) => macro.key.startsWith('TRANS_MACRO_'))
-  .sort((a, b) => a.text.localeCompare(b.name));
+  .sort((a, b) => a.text.localeCompare(b.text));
 
 export const WIDGET_BIOGEOGRAPHICAL_REGIONS = Object.entries(BIOREGIONS)
   .map(([key, value]) => ({
@@ -30,7 +30,7 @@ export const WIDGET_BIOGEOGRAPHICAL_REGIONS = Object.entries(BIOREGIONS)
     text: value,
   }))
   .filter((macro) => macro.key.startsWith('TRANS_BIO_'))
-  .sort((a, b) => a.text.localeCompare(b.name));
+  .sort((a, b) => a.text.localeCompare(b.text));
 
 export const WIDGET_SUBNATIONAL_REGIONS_OPTIONS = Object.entries(
   SUBNATIONAL_REGIONS,
@@ -40,4 +40,4 @@ export const WIDGET_SUBNATIONAL_REGIONS_OPTIONS = Object.entries(
     value: key,
     text: value,
   }))
-  .sort((a, b) => a.text.localeCompare(b.name));
+  .sort((a, b) => a.text.localeCompare(b.text));
