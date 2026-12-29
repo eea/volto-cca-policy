@@ -6,8 +6,8 @@ export default function MenuGoodPractices(props) {
   const dataJsonString = props.dataJson;
   const dataJson = JSON.parse(dataJsonString);
   let panesGoodPractices = [];
-  if (dataJson?.National_Circumstances) {
-    if (dataJson?.National_Circumstances?.BiogeophysicalCharacteristics) {
+  if (dataJson?.Cooperation_Experience) {
+    if (dataJson?.Cooperation_Experience?.DescribeSynergiesAdaptation) {
       panesGoodPractices.push({
         menuItem: 'International frameworks',
         render: () => (
@@ -19,12 +19,17 @@ export default function MenuGoodPractices(props) {
             <div className="styled-dividerBlock secondary has--theme--secondary styled">
               <div className="ui divider secondary divider-spacing-s"></div>
             </div>
-            {dataJson.National_Circumstances.BiogeophysicalCharacteristics}
+            <div
+              dangerouslySetInnerHTML={{
+                __html:
+                  dataJson.Cooperation_Experience.DescribeSynergiesAdaptation,
+              }}
+            />
           </>
         ),
       });
     }
-    if (dataJson?.National_Circumstances?.DemographicSituation) {
+    if (dataJson?.Cooperation_Experience?.DescribeDetailShareInformation) {
       panesGoodPractices.push({
         menuItem: 'Science',
         render: () => (
@@ -36,12 +41,18 @@ export default function MenuGoodPractices(props) {
             <div className="styled-dividerBlock secondary has--theme--secondary styled">
               <div className="ui divider secondary divider-spacing-s"></div>
             </div>
-            {dataJson.National_Circumstances.DemographicSituation}
+            <div
+              dangerouslySetInnerHTML={{
+                __html:
+                  dataJson.Cooperation_Experience
+                    .DescribeDetailShareInformation,
+              }}
+            />
           </>
         ),
       });
     }
-    if (dataJson?.National_Circumstances?.EconomicInfrastructuralSituation) {
+    if (dataJson?.Cooperation_Experience?.DescribeDetailCooperationEnhance) {
       panesGoodPractices.push({
         menuItem: 'Policy',
         render: () => (
@@ -53,7 +64,13 @@ export default function MenuGoodPractices(props) {
             <div className="styled-dividerBlock secondary has--theme--secondary styled">
               <div className="ui divider secondary divider-spacing-s"></div>
             </div>
-            {dataJson.National_Circumstances.EconomicInfrastructuralSituation}
+            <div
+              dangerouslySetInnerHTML={{
+                __html:
+                  dataJson.Cooperation_Experience
+                    .DescribeDetailCooperationEnhance,
+              }}
+            />
           </>
         ),
       });
