@@ -48,17 +48,20 @@ describe('geographic coverage facet value', () => {
         data: [
           { value: 'Europe', count: 0 },
           { value: 'Global', count: 0 },
+          { value: 'Others', count: 0 },
         ],
       },
     ]);
   });
 
-  it('returns Europe and Global alphabetically with their counts', () => {
+  it('returns the direct scopes with their counts, including the map fallback', () => {
     expect(
       getGeographicCoverageFacetValue({
         aggregations: {
           [CHARACTERISATION_FIELD]: {
             buckets: [
+              { key: 'Others', doc_count: 6 },
+              { key: 'Transnational regions', doc_count: 12 },
               { key: 'Global', doc_count: 25 },
               { key: 'Europe', doc_count: 20 },
             ],
@@ -69,6 +72,7 @@ describe('geographic coverage facet value', () => {
     ).toEqual([
       { value: 'Europe', count: 20 },
       { value: 'Global', count: 25 },
+      { value: 'Others', count: 6 },
     ]);
   });
 });

@@ -4,9 +4,11 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { IntlProvider } from 'react-intl';
 import { useSearchContext, useViews } from '@eeacms/search/lib/hocs';
 import NavigatorGeographicCoverageFacet from './NavigatorGeographicCoverageFacet';
+import { getGeographicToolsSearchState } from './utils';
 import {
   CHARACTERISATION_FIELD,
   COUNTRIES_FIELD,
+  GEOGRAPHIC_SCOPE_VALUES,
   TRANSNATIONAL_REGION_FIELD,
 } from '../../../search/navigator_catalogue/geographicCoverage';
 
@@ -71,6 +73,7 @@ const renderFacet = ({
         options={[
           { value: 'Europe', count: 8, selected: false },
           { value: 'Global', count: 5, selected: false },
+          { value: 'Others', count: 6, selected: false },
         ]}
       />
     </IntlProvider>,
@@ -84,7 +87,7 @@ describe('NavigatorGeographicCoverageFacet', () => {
     jest.clearAllMocks();
   });
 
-  it('shows Global and Europe as direct options', () => {
+  it('shows Europe, Global and Other as direct options', () => {
     renderFacet();
 
     expect(
@@ -95,9 +98,28 @@ describe('NavigatorGeographicCoverageFacet', () => {
     expect(
       screen
         .getAllByRole('checkbox')
-        .slice(0, 2)
         .map((option) => option.getAttribute('aria-label')),
-    ).toEqual(['Europe', 'Global']);
+    ).toEqual(['Europe', 'Global', 'Other']);
+  });
+
+  it('selects the same scope as Other tools on the map', () => {
+    const { onSelect } = renderFacet();
+    const other = screen.getByRole('checkbox', { name: 'Other' });
+    expect(other.closest('label')).toHaveTextContent('Other(6)');
+    fireEvent.click(other);
+    expect(onSelect).toHaveBeenCalledWith(GEOGRAPHIC_SCOPE_VALUES.others);
+  });
+
+  it('shows and removes Other when arriving from the map', () => {
+    const { onRemove } = renderFacet(
+      getGeographicToolsSearchState(GEOGRAPHIC_SCOPE_VALUES.others),
+    );
+    const other = screen.getByRole('checkbox', { name: 'Other' });
+    expect(other).toBeChecked();
+    expect(screen.getAllByText('Other')).toHaveLength(2);
+    expect(screen.queryByText('Others')).not.toBeInTheDocument();
+    fireEvent.click(other);
+    expect(onRemove).toHaveBeenCalledWith(GEOGRAPHIC_SCOPE_VALUES.others);
   });
 
   it('clears detailed coverage before selecting a direct scope', () => {
@@ -205,6 +227,7 @@ describe('NavigatorGeographicCoverageFacet', () => {
 
     expect(screen.queryByLabelText('Europe')).not.toBeInTheDocument();
     expect(screen.queryByLabelText('Global')).not.toBeInTheDocument();
+    expect(screen.queryByLabelText('Other')).not.toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Countries' })).toHaveAttribute(
       'aria-expanded',
       'true',
