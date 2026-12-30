@@ -4,7 +4,11 @@ import { getClientProxyAddress } from './../utils';
 import { vocab } from './../vocabulary';
 
 import facets from './facets';
-import { geographicCoverageRuntimeMappings } from './geographicCoverage';
+import {
+  CHARACTERISATION_FIELD,
+  geographicCoverageRuntimeMappings,
+  geographicScopeLabels,
+} from './geographicCoverage';
 import views from './views';
 
 const navigatorCatalogueConfig = {
@@ -46,7 +50,10 @@ export default function installNavigatorCatalogueSearch(config) {
     elastic_index: '_es/globalsearch',
     index_name: 'data_searchui',
     host: process.env.RAZZLE_ES_PROXY_ADDR || 'http://localhost:3000',
-    vocab,
+    vocab: {
+      ...vocab,
+      [CHARACTERISATION_FIELD]: geographicScopeLabels,
+    },
     runtime_mappings: {
       ...build_runtime_mappings(clusters),
       ...geographicCoverageRuntimeMappings,

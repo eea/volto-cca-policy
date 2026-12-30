@@ -10,6 +10,10 @@ export const GEOGRAPHIC_SCOPE_VALUES = {
   others: 'Others',
 };
 
+export const geographicScopeLabels = {
+  [GEOGRAPHIC_SCOPE_VALUES.others]: 'Other',
+};
+
 export const geographicCoverageRuntimeMappings = {
   [CHARACTERISATION_FIELD]: {
     type: 'keyword',
@@ -60,6 +64,7 @@ export const getGeographicCoverageFacetValue = ({
       data: [
         GEOGRAPHIC_SCOPE_VALUES.europe,
         GEOGRAPHIC_SCOPE_VALUES.global,
+        GEOGRAPHIC_SCOPE_VALUES.others,
       ].map((value) => ({
         value,
         count: counts[value] || 0,

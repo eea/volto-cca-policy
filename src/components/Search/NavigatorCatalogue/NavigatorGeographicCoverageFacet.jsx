@@ -7,6 +7,7 @@ import { markSelectedFacetValuesFromFilters } from '@eeacms/search/lib/search/he
 import {
   CHARACTERISATION_FIELD,
   COUNTRIES_FIELD,
+  geographicScopeLabels,
   TRANSNATIONAL_REGION_FIELD,
 } from '../../../search/navigator_catalogue/geographicCoverage';
 
@@ -35,6 +36,14 @@ const valueAsText = (value) =>
     ? value.name
     : String(value ?? '');
 
+const formatFacetValue = (intl, field, value) => {
+  const label =
+    field === CHARACTERISATION_FIELD
+      ? geographicScopeLabels[value] || value
+      : value;
+  return intl.formatMessage({ id: label || 'no-id', defaultMessage: label });
+};
+
 export const getFacetOptions = (facets, filters, field) => {
   const facetValue = facets?.[field];
   const facet = Array.isArray(facetValue) ? facetValue[0] : facetValue;
@@ -48,6 +57,7 @@ export const getFacetOptions = (facets, filters, field) => {
 const FacetOption = ({ field, option, onChange }) => {
   const intl = useIntl();
   const value = valueAsText(option.value);
+  const label = formatFacetValue(intl, field, value);
   const inputId = `navigator-geographic-${field}-${value}`.replace(
     /[^a-zA-Z0-9_-]/g,
     '-',
@@ -59,20 +69,14 @@ const FacetOption = ({ field, option, onChange }) => {
         <input
           id={inputId}
           type="checkbox"
-          aria-label={value}
+          aria-label={label}
           className="sui-multi-checkbox-facet__checkbox"
           checked={Boolean(option.selected)}
           onChange={() => onChange(option)}
         />
         <span className="checkmark" />
         <span className="sui-multi-checkbox-facet__input-text">
-          <Term
-            term={intl.formatMessage({
-              id: value || 'no-id',
-              defaultMessage: value,
-            })}
-            field={field}
-          />
+          <Term term={label} field={field} />
         </span>
       </span>
       <span className="sui-multi-checkbox-facet__option-count">
@@ -151,10 +155,7 @@ const NavigatorActiveFilters = ({ fields, filters, onRemove }) => {
               <Card.Content>
                 <Card.Header className="card-header">
                   <Term
-                    term={intl.formatMessage({
-                      id: value,
-                      defaultMessage: value,
-                    })}
+                    term={formatFacetValue(intl, field, value)}
                     field={field}
                   />
                   <Button
